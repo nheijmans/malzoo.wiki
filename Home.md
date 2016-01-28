@@ -6,7 +6,7 @@ The MalZoo project started of as a internship assignment. The objective is to an
 
 ## Index
 - [Installation](https://github.com/nheijmans/MalZoo/wiki/Installation-and-configuration)
+- [Collected data](https://github.com/nheijmans/MalZoo/wiki/Collected-data)
 - MalZoo visual drawings (coming soon!)
 - Idea's (coming soon as well!)
-
 

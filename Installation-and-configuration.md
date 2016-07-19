@@ -60,16 +60,10 @@ Then extract the ZIP of MalZoo where you want to store the application (e.g. in 
 After the installation you need to go into the config/ directory and copy the configuration file malzoo.conf.dist to malzoo.conf. Adjust the configuration options to your needs in the malzoo.conf file. 
 
 # Usage
-## Single run
-MalZoo has two mandatory arguments when you run it. The first one is the directory with malware samples.
-The other one is the tag you want to give the group of samples (e.g. 2015-01-01_Malwares). This way you can find
-the complete sample set or give a group of specific malware samples a unique label and find these with one search.
-Example single run:
-```
-python Malzoo.py -d /path/to/samples/ -t projectEvil_samples-2015-01-01
-```
-## Continous mode (API, reading mailbox)
-Make sure to modify the config/malzoo.conf to your needs before starting and then run
+MalZoo runs with a bottle API on port 1338 (can be changed in the configuration file). Samples can be added through the API for analysis. Based on the configuration, MalZoo will then share analysis results to the defined method (Mongo or Splunk). 
+
+!! Make sure to modify the config/malzoo.conf to your needs before starting and then run
+To run MalZoo, simple run the following command in the malzoo directory:
 ```
 python Malzoo.py
 ```

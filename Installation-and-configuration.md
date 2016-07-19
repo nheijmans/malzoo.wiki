@@ -1,6 +1,14 @@
 # Installation
 MalZoo uses open source programs which needs to be installed before using it. 
 
+## Automated
+In the newest update, a bootstrap.sh is included. Run this with the command ```sh bootstrap.sh``` and when it is finished, run ```export LD_LIBRARY_PATH=/usr/local/lib:$LD_LIBRARY_PATH``` so that the fuzzy library can be found.
+
+## Manually
+### Packages
+Install the mandatory packages. With apt-get:
+```sudo apt-get update;sudo apt-get install -y vim build-essential python-dev libtool bison autoconf python-magic tmux ssdeep git unzip zip python-pip python-bottle python-requests libldap-dev libsasl2-dev libldap2-dev libssl-dev```
+
 ### Mongo Database
 Make sure to install the Mongo Database first and then the pymongo module. For detailed info
 on how to install mongo, see: http://docs.mongodb.org/manual/tutorial/install-mongodb-on-ubuntu/#install-mongodb
@@ -45,17 +53,23 @@ python setup.py build
 sudo python setup.py install
 ```
 
-Then extract the ZIP of MalZoo where you want to store the application (e.g. in /opt/) or git clone the repository and you are ready to go (well, almost)
+Then extract the ZIP of MalZoo where you want to store the application (e.g. in /opt/) or git clone the repository and configure MalZoo.
 
 # Configuration
 After the installation you need to adjust the configuration file app.conf in the config directory. 
 Also don't forget to assign the correct number of CPU's, this will be used by the multiprocessing module of Python to start it's processes. 
 
 # Usage
+## Single run
 MalZoo has two mandatory arguments when you run it. The first one is the directory with malware samples.
 The other one is the tag you want to give the group of samples (e.g. 2015-01-01_Malwares). This way you can find
 the complete sample set or give a group of specific malware samples a unique label and find these with one search.
-Example cmd:
+Example single run:
 ```
-python MalZoo.py -d /path/to/samples/ -t projectEvil_samples-2015-01-01
+python Malzoo.py -d /path/to/samples/ -t projectEvil_samples-2015-01-01
+```
+## Continous mode (API, reading mailbox)
+Make sure to modify the config/malzoo.conf to your needs before starting and then run
+```
+python Malzoo.py
 ```

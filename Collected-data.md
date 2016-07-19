@@ -21,7 +21,35 @@
 * Strings
 
 ## Office-documents
-Coming soon
+* MD5
+* SHA-1
+* Filetype
+* Filename
+* Indicators (with olevba)
+
+## ZIP
+* MD5
+* SHA-1 
+* Files in ZIP (each file will be pushed for static analysis)
+* Filesize
+* Filetype
 
 ## E-mails
-Coming soon
+* From
+* To
+* CC
+* BCC
+* Subject
+* Date
+* Attachments (will be pushed for static analysis as well)
+* Msg_id
+* attachment filenames
+* URL's from the message body
+
+## Other files
+* Filename
+* Filetype
+* Filesize
+* MD5
+* SHA-1
+* YARA results

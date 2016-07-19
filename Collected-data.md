@@ -1,8 +1,8 @@
 # Overview of data collected per filetype
 [Portable Executable](#pe-files)  
-[Office Documents](#office-documents)
-[ZIP files](#zip)  
-[E-mails](#e-mails)
+[Office Documents](#office-documents)  
+[ZIP files](#zip)    
+[E-mails](#e-mails)  
 [Other-files](#Other-files)
 
 

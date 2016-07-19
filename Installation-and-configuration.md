@@ -56,8 +56,7 @@ sudo python setup.py install
 Then extract the ZIP of MalZoo where you want to store the application (e.g. in /opt/) or git clone the repository and configure MalZoo.
 
 # Configuration
-After the installation you need to adjust the configuration file app.conf in the config directory. 
-Also don't forget to assign the correct number of CPU's, this will be used by the multiprocessing module of Python to start it's processes. 
+After the installation you need to go into the config/ directory and copy the configuration file malzoo.conf.dist to malzoo.conf. Adjust the configuration options to your needs in the malzoo.conf file. 
 
 # Usage
 ## Single run

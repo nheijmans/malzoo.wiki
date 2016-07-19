@@ -51,6 +51,7 @@ unzip master.zip
 cd pydeep-master
 python setup.py build
 sudo python setup.py install
+export LD_LIBRARY_PATH=/usr/local/lib:$LD_LIBRARY_PATH
 ```
 
 Then extract the ZIP of MalZoo where you want to store the application (e.g. in /opt/) or git clone the repository and configure MalZoo.

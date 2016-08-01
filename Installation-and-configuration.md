@@ -54,6 +54,8 @@ sudo python setup.py install
 export LD_LIBRARY_PATH=/usr/local/lib:$LD_LIBRARY_PATH
 ```
 
+Finally, create the folders for storage of samples:
+``` mkdir attachments uploads storage ```
 Then extract the ZIP of MalZoo where you want to store the application (e.g. in /opt/) or git clone the repository and configure MalZoo.
 
 # Configuration

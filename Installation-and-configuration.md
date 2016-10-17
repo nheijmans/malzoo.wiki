@@ -64,8 +64,14 @@ After the installation you need to go into the config/ directory and copy the co
 # Usage
 MalZoo runs with a bottle API on port 1338 (can be changed in the configuration file). Samples can be added through the API for analysis. Based on the configuration, MalZoo will then share analysis results to the defined method (Mongo or Splunk). 
 
-!! Make sure to modify the config/malzoo.conf to your needs before starting and then run
-To run MalZoo, simple run the following command in the malzoo directory:
+!! Make sure to modify the config/malzoo.conf to your needs before spinning MalZoo up. To start, run the following command in the malzoo directory:
 ```
 python Malzoo.py
+```
+
+And it should show something like this:
+```
+[*] Malzoo wil run in monitor mode now!
+[*] Starting components...
+[+] Starting API supplier!
 ```

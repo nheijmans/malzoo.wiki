@@ -66,7 +66,7 @@ MalZoo runs with a bottle API on port 1338 (can be changed in the configuration 
 
 !! Make sure to modify the config/malzoo.conf to your needs before spinning MalZoo up. To start, run the following command in the malzoo directory:
 ```
-python Malzoo.py
+python malzoo.py
 ```
 
 And it should show something like this:

@@ -10,5 +10,7 @@ If a sample needs a different tag then the one defined in the configuration file
 A sample is submitted successfully if the above commands return ```File submitted for analysis!```
 
 # Directory monitoring
+Another method of adding samples to the analysis queue is by monitoring a directory for new samples. New samples can be copied in the directory and will be picked up in a few seconds for analysis. The directory that needs to be monitored can be set in the configuration file. 
 
 # Mailbox (IMAP)
+The mailbox supplier focusses on two sample types: e-mail messages and attachments. Both will be analysed and the results stored. Multiple use-cases can be applied on this supplying method. One example is offering a mailbox for employees in a company that can send suspicious mails. Another one could be a sample collector with the samples in attachments. 

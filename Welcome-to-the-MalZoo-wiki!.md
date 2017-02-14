@@ -11,4 +11,8 @@ Samples can be submitted via:
 * Directory Monitoring
 * Mailbox (IMAP)
 
+And exported to:
+* Mongo DB
+* ElasticSearch
+* Splunk
 

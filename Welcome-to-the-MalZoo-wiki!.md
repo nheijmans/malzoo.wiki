@@ -15,4 +15,4 @@ And exported to:
 * Mongo DB
 * ElasticSearch
 * Splunk
-
+* Text file (JSON)

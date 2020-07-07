@@ -1,6 +1,3 @@
-# Installation
-MalZoo uses open source programs which needs to be installed before using it. 
-
 ## Automated
 In the newest update, a bootstrap.sh is included. Run this with the command ```sh bootstrap.sh``` and when it is finished, run ```export LD_LIBRARY_PATH=/usr/local/lib:$LD_LIBRARY_PATH``` so that the fuzzy library can be found.
 
